@@ -7,7 +7,7 @@ An 8-week, hands-on bootcamp by **CNCF × CNCG Kaduna** for cloud engineers movi
 
 Each week has one live 1-hour session with a guest tutor and a markdown walkthrough in this repo, so you can follow along live or work through it later at your own pace.
 
-> **Dates are tentative.** The bootcamp starts 17 January 2027. Check the community channels for confirmed times.
+> The bootcamp runs every Saturday from 16 January to 6 March 2027. Session times are shared in the community channels.
 
 ## How to use this repo
 
@@ -42,6 +42,7 @@ Sessions run every Saturday from 16 January to 6 March 2027.
 - [AI Systems Performance Engineering](https://www.oreilly.com/library/view/ai-systems-performance/9798341627772/), Chris Fregly: the bootcamp's anchor book
 - [100 Days of Inference](https://github.com/elizabetht/100-days-of-inference), Elizabeth T.: daily hands-on inference exercises
 - [Inference Engineering](https://www.baseten.co/inference-engineering), Philip Kiely: a practical guide to serving models
+- [GPU Performance Engineering Resources](https://github.com/wafer-ai/gpu-perf-engineering-resources), Wafer: a curated reading list from GPU fundamentals to production inference
 
 ## For tutors
 
